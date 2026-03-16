@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Expense Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+<h1>💰 Expense Tracker</h1>
+
+<div class="summary">
+
+<div class="card balance">
+<h3>Balance</h3>
+<p id="balance">0</p>
+</div>
+
+<div class="card income">
+<h3>Income</h3>
+<p id="money-plus">0</p>
+</div>
+
+<div class="card expense">
+<h3>Expense</h3>
+<p id="money-minus">0</p>
+</div>
+
+</div>
+
+<div class="chart-container">
+<h2>Overview</h2>
+<canvas id="expenseChart"></canvas>
+</div>
+
+<div class="transactions">
+
+<h2>Transactions</h2>
+
+<div class="filters">
+<button onclick="filterTransactions('all')">All</button>
+<button onclick="filterTransactions('income')">Income</button>
+<button onclick="filterTransactions('expense')">Expense</button>
+</div>
+
+<ul id="list"></ul>
+
+</div>
+
+<div class="form-container">
+
+<h2>Add Transaction</h2>
+
+<form id="form">
+
+<input type="text" id="text" placeholder="Description" required>
+
+<select id="type">
+<option value="income">Income</option>
+<option value="expense">Expense</option>
+</select>
+
+<input type="number" id="amount" placeholder="Amount" required>
+
+<select id="category"></select>
+
+<button type="submit">Add Transaction</button>
+
+</form>
+
+</div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
